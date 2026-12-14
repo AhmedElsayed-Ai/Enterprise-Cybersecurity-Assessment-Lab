@@ -10,6 +10,15 @@ My objective was not simply to run a vulnerability scanner, but to understand wh
 
 **Scope:** student-controlled virtual machines only. This was an academic, non-destructive security assessment, not a production penetration test or a demonstration of successful exploitation.
 
+## Assessment outcomes at a glance
+
+| 4 assessed hosts | 8 OpenVAS PDFs | 14 original validation logs reviewed | 23 → 13 non-log findings |
+| :---: | :---: | :---: | :---: |
+
+**Independent validation:** Fedora default documentation changed from HTTP 200 to 403; Wazuh API returned 401; enrollment 1515 was closed while agent transport 1514 remained reachable. Windows 11 port 5357 remained open and returned HTTP 503 to the selected request.
+
+[Independent validation and handover](docs/independent-validation.md) · [Test matrix (CSV)](evidence/validation-results.csv) · [Selected original output](evidence/selected-validation-output.txt)
+
 ## Project navigation
 
 - [Phase 1 — Lab design and system deployment](#phase-1--lab-design-and-system-deployment)
