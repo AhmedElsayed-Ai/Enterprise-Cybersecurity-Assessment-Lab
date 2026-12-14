@@ -51,6 +51,12 @@ flowchart TD
 
 Greenbone/OpenVAS, Nmap, Nikto, Lynis, testssl.sh, Windows Defender, Windows Firewall, Apache, Zeek and Wazuh.
 
+## Technical deep dive
+
+The detailed implementation guide covers the service inventory, five-stage assessment workflow, host-by-host hardening, independent validation, supplementary audits and unresolved findings. Lynis completed 262 checks (67/100 hardening index), and Nikto recorded 8,277 requests, 10 observations and no scanner errors.
+
+**[Detailed technical implementation and validation](docs/technical-implementation.md)**
+
 ## Limitations
 
 Three high and six medium findings remained after scanning; many Linux SSH matches had low QoD (30–50%) and require vendor-specific validation. A Windows 11 scan showing no non-log findings is not a guarantee of security. No host compromise, credential attack, exploit chain or data exfiltration was demonstrated. No backup/restore cycle was verified. Scanner reports are included as portfolio copies; four contain a removed scanner-probe password marker. No course instructions or raw credential files are published.
