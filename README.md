@@ -236,3 +236,7 @@ The following files supplement the original reports and screenshots. Configurati
 ## Scope and evidence limitations
 
 The project did not demonstrate successful host compromise, credential attacks, privilege escalation, persistence, denial of service, exfiltration or production SOC work. No completed backup restoration or continuous monitoring effectiveness was independently established. Four PDF portfolio copies remove a scanner-probe password marker; other report copies retain their source bytes. Course instructions and raw credentials are excluded.
+
+## Published evidence index
+
+[View every published PDF and PNG, with file sizes and integrity hashes](docs/published-evidence-index.md). The index links directly to the retained evidence files.
