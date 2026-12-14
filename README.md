@@ -222,6 +222,17 @@ Recommended maintenance includes reviewing monitoring and agent health daily, re
 
 This project demonstrates service inventory, Windows/Linux administration, VMware, network troubleshooting, vulnerability triage, system hardening, web/TLS assessment, centralized monitoring infrastructure, independent validation, technical documentation and communicating residual risk. The workflow is transferable to IT infrastructure, application support, security operations support and junior cybersecurity roles.
 
+## Configuration excerpts and verification scripts
+
+The following files supplement the original reports and screenshots. Configuration excerpts reflect documented lab settings. The standalone scripts were assembled for the portfolio after the project; they are not original standalone scripts or newly executed tests. The historical outcomes remain supported by the project evidence, not by the existence of these scripts. Configuration excerpts are not complete deployment files.
+
+| File | Provenance |
+| --- | --- |
+| [Apache TRACE configuration](configs/apache/99-disable-trace.conf) | Documented configuration excerpt |
+| [Linux TCP timestamp configuration](configs/linux/99-disable-tcp-timestamps.conf) | Documented configuration excerpt |
+| [Fedora verification commands](scripts/fedora-verify.sh) | Assembled from the original documented command checklist |
+| [Windows security review](scripts/windows-security-review.ps1) | Reconstructed read-only review; exact original transcript unavailable |
+
 ## Scope and evidence limitations
 
 The project did not demonstrate successful host compromise, credential attacks, privilege escalation, persistence, denial of service, exfiltration or production SOC work. No completed backup restoration or continuous monitoring effectiveness was independently established. Four PDF portfolio copies remove a scanner-probe password marker; other report copies retain their source bytes. Course instructions and raw credentials are excluded.
