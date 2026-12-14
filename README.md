@@ -240,3 +240,9 @@ The project did not demonstrate successful host compromise, credential attacks, 
 ## Published evidence index
 
 [View every published PDF and PNG, with file sizes and integrity hashes](docs/published-evidence-index.md). The index links directly to the retained evidence files.
+
+## Languages, tools and evidence status
+
+**Languages and file formats:** PowerShell, Bash, Apache configuration, Linux sysctl, Mermaid, Markdown.
+
+Eight OpenVAS PDF publication copies and ten PNG screenshots are indexed. Configuration excerpts reflect documented changes; standalone review scripts were assembled later. No new live scans or endpoint tests were run during the portfolio review.
