@@ -1,0 +1,11 @@
+id,target,control,observed_result,source,status
+V01,Windows Server 2022,Management authentication,5985 open; HTTP 401 Negotiate,server2022-test.txt; server2022-unauth-test.txt,Observed scoped
+V02,Fedora,HTTP methods,OPTIONS HEAD GET POST; TRACE absent,fedora-test.txt; nikto-fedora.txt,Observed scoped
+V03,Fedora,Default resource access,HTTP 200 before; HTTP 403 after,fedora-readme-before.txt; fedora-readme-after.txt,Observed before and after
+V04,Ubuntu Wazuh,Agent versus enrollment,1514 open; 1515 closed; 22 and 443 open,ubuntu-test.txt,Observed scoped
+V05,Ubuntu Wazuh,Dashboard API,HTTP 401 authentication required,ubuntu-auth-test.txt,Observed scoped
+V06,Ubuntu Wazuh,TLS protocol,TLS 1.2 and 1.3 offered; legacy protocols absent,testssl-ubuntu-20261101-200910.log,Observed scoped
+V07,Windows 11,Network exposure,139 445 3389 5985 filtered; 5357 open,windows11-access-test.txt,Observed scoped
+V08,Windows 11,HTTPAPI,HTTP 503 Service Unavailable,windows11-http-test.txt; windows11-test.txt,Observed unresolved
+V09,Fedora,Lynis audit,262 tests; hardening index 67,lynis-fedora.txt,Observed baseline
+V10,Ubuntu Wazuh,Test output collision,Non-empty logfile error; separately dated run completed,testssl-ubuntu.log; testssl-ubuntu-20261101-200910.log,Observed scoped
