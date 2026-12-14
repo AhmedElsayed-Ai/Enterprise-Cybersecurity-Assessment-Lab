@@ -1,0 +1,52 @@
+# Selected source output — original logs, excerpts only
+# Academic lab, Nov 1–2 2026. Headers/identifiers omitted; spacing normalized.
+
+[server2022-unauth-test.txt]
+HTTP/1.1 401
+Server: Microsoft-HTTPAPI/2.0
+WWW-Authenticate: Negotiate
+
+[fedora-readme-before.txt]
+HTTP/1.1 200 OK
+Server: Apache/2.4.66 (Fedora Linux)
+
+[fedora-readme-after.txt]
+HTTP/1.1 403 Forbidden
+Server: Apache/2.4.66 (Fedora Linux)
+
+[fedora-test.txt]
+Supported Methods: OPTIONS HEAD GET POST
+
+[ubuntu-test.txt]
+22/tcp open ssh
+443/tcp open ssl/https
+1514/tcp open
+1515/tcp closed
+
+[ubuntu-auth-test.txt]
+HTTP/1.1 401 Unauthorized
+{"statusCode":401,"error":"Unauthorized","message":"Authentication required"}
+
+[windows11-access-test.txt]
+139/tcp filtered netbios-ssn
+445/tcp filtered microsoft-ds
+3389/tcp filtered ms-wbt-server
+5357/tcp open http
+5985/tcp filtered wsman
+
+[windows11-http-test.txt]
+HTTP/1.1 503 Service Unavailable
+Server: Microsoft-HTTPAPI/2.0
+
+[testssl-ubuntu-20261101-200910.log]
+SSLv2 not offered (OK)
+SSLv3 not offered (OK)
+TLS 1 not offered
+TLS 1.1 not offered
+TLS 1.2 offered (OK)
+TLS 1.3 offered (OK): final
+Strict Transport Security not offered
+
+[lynis-fedora.txt]
+Hardening index : 67
+Tests performed : 262
