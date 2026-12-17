@@ -2,7 +2,7 @@
 
 **Ahmed Elsayed | triOS College — IT3B Cybersecurity Final Project | October–November 2026**
 
-[Ahmed Elsayed — Personal Website & Technical Portfolio](https://ahmedelsayed-ai.github.io/AhmedElsayed-Ai/)
+[Ahmed Elsayed — Personal Website & Technical Portfolio](https://ahmedelsayed.ca/)
 
 ## Project overview
 
