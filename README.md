@@ -2,6 +2,8 @@
 
 **Ahmed Elsayed | triOS College — IT3B Cybersecurity Final Project | October–November 2026**
 
+[Ahmed Elsayed — Personal Website & Technical Portfolio](https://ahmedelsayed-ai.github.io/AhmedElsayed-Ai/)
+
 ## Project overview
 
 This multi-week academic project involved building and administering a five-VM training environment, assessing four Windows and Linux targets from Kali Linux, investigating security findings, applying defensive changes, recovering services when problems occurred, retesting controls and documenting the evidence. The final documented assessment period was October 22–November 2, 2026; the eight exported scanner reports are dated October 30–31 (UTC).
